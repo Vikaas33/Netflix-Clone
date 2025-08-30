@@ -1,0 +1,51 @@
+ :root{
+    --color: rgb(83, 19, 83);
+    --seccolor: rgb(29, 29, 185);
+ }
+
+ *{
+    margin: 0;
+    padding: 0;
+ }
+
+    .nav ul{
+         background-color: var(--color);
+         padding: 0px;
+    }
+    
+     ul {
+        list-style: none;
+        display: flex;
+        padding: 0px 1px;
+    }
+
+    ul li{
+        border: 0px solid var(--seccolor);
+    }
+
+    li {
+        padding: 9px;
+
+    }
+
+    .Home {
+        color: rgb(247, 6, 6);
+    }
+
+    .About {
+        color: rgb(38, 255, 0);
+    }
+
+    .Email {
+        color: rgb(16, 16, 251);
+    }
+
+    .Contact {
+        color: yellow;
+    }
+
+    div p{
+        padding: 6px;
+        color: rgb(133, 255, 10);
+        background-color: var(--seccolor);
+    }

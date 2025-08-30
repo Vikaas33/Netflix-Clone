@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transforms</title>
+    <style>
+        .container{
+            width: 45vw;
+            height: 55vh;
+            background-color: purple;
+            border: 2px solid blue;
+             align-items: center;
+            display: flex;
+            justify-content: center;  /* Justify-content is used for X axis */
+        }
+        .box{
+            width: 55px;
+            height: 55px;
+            border: 2px solid black;
+            background-color: rgb(208, 255, 0);
+           /* transform: rotateZ(40deg); 
+            transform: rotate(0.5turn); 
+            transform: rotateZ(9deg); 
+            transform: scale(1.5); 
+            transform: scaleX(1.5); 
+            transform: scaleY(1.5);
+            transform: skewY(34deg);  
+            transform: translateY(100%); */
+            transform: translateY(100%) skewX(40deg) translateX(45%); 
+            transform-origin: 0% 0%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+          Box
+        </div>
+    </div>
+</body>
+</html>

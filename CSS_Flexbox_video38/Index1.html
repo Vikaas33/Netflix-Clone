@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netflix Trending</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #000;
+      color: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    h2 {
+      margin: 20px;
+      font-size: 24px;
+    }
+
+    .trending-container {
+      display: flex;
+      overflow-x: auto;
+      gap: 15px;
+      padding: 20px;
+      scroll-behavior: smooth;
+    }
+
+    .trending-container::-webkit-scrollbar {
+      display: none;
+    }
+
+    .card {
+      position: relative;
+      min-width: 180px;
+      height: 260px;
+      flex-shrink: 0;
+      border-radius: 10px;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .card:hover {
+      transform: scale(1.1);
+      cursor: pointer;
+    }
+
+    .rank {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      font-size: 28px;
+      font-weight: bold;
+      background: rgba(0,0,0,0.6);
+      padding: 4px 10px;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Trending Now</h2>
+  <div class="trending-container">
+    <div class="card">
+      <span class="rank">1</span>
+      <img src="https://occ-0-2464-3647.1.nflxso.net/dnm/api/v6/mA…AHtndE5xrFBIzsX0JVN6c9w-0AVT1lkdh3b6Xa.webp?r=2b8" alt="Wednesday">
+    </div>
+    <div class="card">
+      <span class="rank">2</span>
+      <img src="https://i.imgur.com/wf3aTjN.jpg" alt="Kapil Show">
+    </div>
+    <div class="card">
+      <span class="rank">3</span>
+      <img src="https://i.imgur.com/cIS8Xch.jpg" alt="Raid 2">
+    </div>
+    <div class="card">
+      <span class="rank">4</span>
+      <img src="https://i.imgur.com/e1hLx8r.jpg" alt="Squid Game">
+    </div>
+    <div class="card">
+      <span class="rank">5</span>
+      <img src="https://i.imgur.com/NM9uEXZ.jpg" alt="Another Show">
+    </div>
+  </div>
+
+</body>
+</html>

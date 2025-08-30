@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object-fit & object-coveer</title>
+    <style>
+        .container {
+            width: 500px;
+            height: 400px;
+            border: 2px solid black;
+            /*  background-color: antiquewhite; 
+            background-position: top right;
+            background-image:url("https://cdn.pixabay.com/photo/2024/05/26/10/15/bird-8788491_1280.jpg") ;
+            background-position: 50% 50%;  */
+            background-position: center center;
+            background-image: url(https://hips.hearstapps.com/hmg-prod/images/small-dogs-6626cf74dfe17.jpg?crop=0.838xw:0.630xh;0.0785xw,0.175xh&resize=120:*);
+            /* background-repeat: repeat-y;  */
+            background-repeat: no-repeat; 
+            background-clip: border-box;
+
+        }
+
+        img {
+            width: 500px;
+            height: 400px;
+            /* object-fit: contain;  
+            /* object-fit: fill;  
+            object-position: top-left; */
+            object-position: 10px 20px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- <img src="https://cdn.pixabay.com/photo/2024/05/26/10/15/bird-8788491_1280.jpg" alt="Image"> -->
+    </div>
+</body>
+
+</html>

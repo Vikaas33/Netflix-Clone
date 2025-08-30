@@ -1,0 +1,45 @@
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 302px);
+  grid-template-rows: repeat(4, 200px);
+  gap: 25px;
+  padding: 2px;
+  margin: 134px;
+  border: 2px solid white;
+}
+
+.item {
+  border: 2px solid rgba(247,245,245,0.9);
+  background-color: rgba(247,245,245,0.9);
+  width: 302px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.btn-group {
+  display: flex;
+  gap: 8px;
+  
+}
+
+.btn-group .btn {
+  flex: 1;
+  padding: 8px;
+  background-color: rgb(4, 64, 215);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+
+.btn-group .btn1 {
+  flex: 1;
+  padding: 8px;
+  background-color: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+}

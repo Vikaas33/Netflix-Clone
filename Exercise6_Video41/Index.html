@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise6 Navbar</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: white;
+        }
+
+        nav {
+            padding: 5px 0;
+            margin: 4px 20%;
+            font-size: 14px;
+        }
+
+        .img {
+            padding: 0px;
+            margin: 7px 22%;
+            justify-items: flex-start;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            justify-content: right;
+
+        }
+
+        ul li {
+            margin: 6px 10px;
+            padding: 4px;
+
+
+
+        }
+
+        ul li a {
+            text-decoration: none;
+        }
+
+        .dropdown a::after {
+            /* ▿ ∨  ▾*/
+            content: " ∨";
+            font-size: 0.5em;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+
+        <nav>
+
+            <ul>
+                <div class="img">
+                    <img width="80px" src="UltraEdit.png" alt="Logo">
+                </div>
+                <li class="dropdown"><a href="#">Products</a> </li>
+                <li class="dropdown"><a href="#">Pricing</a> </li>
+                <li class="dropdown"><a href="#">Resources</a> </li>
+                <li class="dropdown"><a href="#">About Us</a> </li>
+
+            </ul>
+        </nav>
+    </header>
+    <main>
+
+    </main>
+    <footer></footer>
+</body>
+
+</html>

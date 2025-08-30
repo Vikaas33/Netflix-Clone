@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise5 Design The Layout</title>
+    <style>
+        :root {
+            --primary-color: rgb(255, 141, 160);
+            --secondary-color: rgb(253, 253, 193);
+            --text-color: rgb(4, 6, 89);
+            --border-color: rgb(1, 0, 0);
+            --background-color: rgb(55, 154, 55);
+            --hover-color: rgb(247, 127, 22);
+
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--secondary-color);
+        }
+
+        .nav{
+            position: sticky;
+        }
+        ul{
+            position: sticky;
+        }
+
+        ul li {
+            list-style: none;
+            padding: 20px;
+            font-weight: bold;
+            position: sticky;
+            /*display: inline; */
+        }
+
+        nav ul {
+            border: 2px solid black;
+            background-color: var(--primary-color);
+            position: sticky;
+            display: flex;
+            /* padding: 20px; */
+            font-weight: 400px;
+            
+        }
+
+        ul li a {
+            text-decoration: none;
+            color: var(--text-color);
+
+        }
+
+        li {
+            padding: 20px;
+            color: var(--text-color);
+        }
+
+       /* .main-container {
+            text-align: center;
+            justify-content: center;
+           
+        }
+*/
+        .container {
+            width: 1220px;
+            height: 540px;
+            padding: 4px;
+            margin: 15px;
+            color: pink;
+            background-color: var(--background-color);
+            border: 2px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-size: 16px;
+        }
+
+         .container p{
+            text-align: center;
+        }
+
+        .box1 {
+            width: 340px;
+            height: 340px;
+            padding: 10px;
+            margin: auto;
+            color: rgb(247, 247, 96);
+            background-color: var(--hover-color);
+            border: 2px solid var(--border-color);
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+
+
+        }
+
+        .box2 {
+            width: 340px;
+            height: 340px;
+            padding: 10px;
+            margin: auto;
+            color: rgb(38, 117, 219);
+            background-color: var(--hover-color);
+            border: 2px solid var(--border-color);
+            justify-content: center;
+           align-items: center; 
+           display: flex;
+
+        }
+
+        .box3 {
+            width: 900px;
+            height: 80px;
+            border-radius: 25px;
+            margin: 0px auto;
+            color: rgb(214, 8, 74);
+            background-color: var(--border-color);
+            border: 2px solid var(--border-color);
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            font-size: 40px;
+        }
+        .footer{
+            width: auto;
+            height: 26px;
+            text-align: center;
+            padding: 13px;
+            margin: 50px auto 0px;
+            background-color: var(--background-color);
+
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="nav">
+            <nav>
+                <ul>
+                    <li><a href="/">Home</li></a>
+                    <li><a href="/">About</li></a>
+                    <li><a href="/">Services</li></a>
+                    <li><a href="/">Contact Us</li></a>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <p>I am a box</p>
+            <div class="container box1">I am box1</div>
+            <div class="container box2">I am box2</div>
+        </div>
+        <div class="container box3">Welcome to Sigma Web Development Express</div>
+    </main>
+    <footer>
+       <div class="footer">
+        <p>@2025 Sigma Web Development</p>
+       </div>
+    </footer>
+</body>
+
+</html>

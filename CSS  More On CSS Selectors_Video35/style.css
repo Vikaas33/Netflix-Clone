@@ -1,0 +1,43 @@
+ /* .box:first-child {
+            color: rgb(25, 101, 2);
+        } */
+
+        /* .box::first-line {
+            background-color: red;
+        } */
+
+        .boxes *{
+            color: blue;
+            border: 2px solid red;
+        }
+        /* p, a, .box, [data-color="primary"] {
+            padding-top: 45px;
+        } */
+         /* .box:nth-child(even){
+            background-color: yellowgreen;
+         } */
+
+         /* .box:nth-last-child(1){
+            background-color: bisque;
+         } */
+
+         /* .box:nth-last-of-type(1){
+font-size: large;
+         } */
+          /* .boxes::before{
+            content: "Vikaas is good";
+          } */
+           .boxes::after{
+            content: "Vikaas is good";
+          }
+          ::selection{
+            color: rgb(140, 165, 42);
+            background-color: rgb(0, 16, 16);
+          }
+          .box::first-letter{
+            color: peru;
+            font-size: 45px;
+          }
+          input::placeholder{
+            color: rgb(106, 106, 110);
+          }
